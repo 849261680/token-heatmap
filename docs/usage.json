@@ -1,515 +1,8 @@
 {
-  "generated_at": "2026-09-16T09:49:09+08:00",
+  "generated_at": "2026-12-18T22:29:31+08:00",
   "timezone": "Local",
   "days": 365,
   "rows": [
-    {
-      "day": "2025-09-17",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-09-18",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-09-19",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-09-20",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-09-21",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-09-22",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-09-23",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-09-24",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-09-25",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-09-26",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-09-27",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-09-28",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-09-29",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-09-30",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-10-01",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-10-02",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-10-03",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-10-04",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-10-05",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-10-06",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-10-07",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-10-08",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-10-09",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-10-10",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-10-11",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-10-12",
-      "total_tokens": 20273,
-      "providers": {
-        "codex": 20273
-      }
-    },
-    {
-      "day": "2025-10-13",
-      "total_tokens": 726265,
-      "providers": {
-        "codex": 726265
-      }
-    },
-    {
-      "day": "2025-10-14",
-      "total_tokens": 4607511,
-      "providers": {
-        "codex": 4607511
-      }
-    },
-    {
-      "day": "2025-10-15",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-10-16",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-10-17",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-10-18",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-10-19",
-      "total_tokens": 1372125,
-      "providers": {
-        "codex": 1372125
-      }
-    },
-    {
-      "day": "2025-10-20",
-      "total_tokens": 1745984,
-      "providers": {
-        "codex": 1745984
-      }
-    },
-    {
-      "day": "2025-10-21",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-10-22",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-10-23",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-10-24",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-10-25",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-10-26",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-10-27",
-      "total_tokens": 8227,
-      "providers": {
-        "codex": 8227
-      }
-    },
-    {
-      "day": "2025-10-28",
-      "total_tokens": 2907720,
-      "providers": {
-        "codex": 2907720
-      }
-    },
-    {
-      "day": "2025-10-29",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-10-30",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-10-31",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-11-01",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-11-02",
-      "total_tokens": 3686557,
-      "providers": {
-        "codex": 3686557
-      }
-    },
-    {
-      "day": "2025-11-03",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-11-04",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-11-05",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-11-06",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-11-07",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-11-08",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-11-09",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-11-10",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-11-11",
-      "total_tokens": 28489419,
-      "providers": {
-        "codex": 28489419
-      }
-    },
-    {
-      "day": "2025-11-12",
-      "total_tokens": 19199906,
-      "providers": {
-        "codex": 19199906
-      }
-    },
-    {
-      "day": "2025-11-13",
-      "total_tokens": 6962791,
-      "providers": {
-        "codex": 6962791
-      }
-    },
-    {
-      "day": "2025-11-14",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-11-15",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-11-16",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-11-17",
-      "total_tokens": 11591158,
-      "providers": {
-        "codex": 11591158
-      }
-    },
-    {
-      "day": "2025-11-18",
-      "total_tokens": 3531666,
-      "providers": {
-        "codex": 3531666
-      }
-    },
-    {
-      "day": "2025-11-19",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-11-20",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-11-21",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-11-22",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-11-23",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-11-24",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-11-25",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-11-26",
-      "total_tokens": 5943506,
-      "providers": {
-        "codex": 5943506
-      }
-    },
-    {
-      "day": "2025-11-27",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-11-28",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-11-29",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-11-30",
-      "total_tokens": 1011283,
-      "providers": {
-        "codex": 1011283
-      }
-    },
-    {
-      "day": "2025-12-01",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-12-02",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-12-03",
-      "total_tokens": 830594,
-      "providers": {
-        "codex": 830594
-      }
-    },
-    {
-      "day": "2025-12-04",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-12-05",
-      "total_tokens": 14194425,
-      "providers": {
-        "codex": 14194425
-      }
-    },
-    {
-      "day": "2025-12-06",
-      "total_tokens": 19520801,
-      "providers": {
-        "codex": 19520801
-      }
-    },
-    {
-      "day": "2025-12-07",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-12-08",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-12-09",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-12-10",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-12-11",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-12-12",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-12-13",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-12-14",
-      "total_tokens": 119816,
-      "providers": {
-        "codex": 119816
-      }
-    },
-    {
-      "day": "2025-12-15",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-12-16",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-12-17",
-      "total_tokens": 6435,
-      "providers": {
-        "codex": 6435
-      }
-    },
-    {
-      "day": "2025-12-18",
-      "total_tokens": 237240,
-      "providers": {
-        "codex": 237240
-      }
-    },
     {
       "day": "2025-12-19",
       "total_tokens": 0,
@@ -527,10 +20,8 @@
     },
     {
       "day": "2025-12-22",
-      "total_tokens": 7561,
-      "providers": {
-        "codex": 7561
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2025-12-23",
@@ -1029,24 +520,18 @@
     },
     {
       "day": "2026-04-01",
-      "total_tokens": 2333161,
-      "providers": {
-        "codex": 2333161
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-04-02",
-      "total_tokens": 18790519,
-      "providers": {
-        "codex": 18790519
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-04-03",
-      "total_tokens": 14890422,
-      "providers": {
-        "codex": 14890422
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-04-04",
@@ -1055,45 +540,33 @@
     },
     {
       "day": "2026-04-05",
-      "total_tokens": 2753439,
-      "providers": {
-        "codex": 2753439
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-04-06",
-      "total_tokens": 36106321,
-      "providers": {
-        "codex": 36106321
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-04-07",
-      "total_tokens": 2434316,
-      "providers": {
-        "codex": 2434316
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-04-08",
-      "total_tokens": 105796592,
-      "providers": {
-        "codex": 105796592
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-04-09",
-      "total_tokens": 228424347,
-      "providers": {
-        "codex": 228424347
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-04-10",
-      "total_tokens": 39021107,
-      "providers": {
-        "codex": 39021107
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-04-11",
@@ -1104,110 +577,82 @@
     },
     {
       "day": "2026-04-12",
-      "total_tokens": 128369852,
+      "total_tokens": 12571,
       "providers": {
-        "codex": 128357281,
         "opencode": 12571
       }
     },
     {
       "day": "2026-04-13",
-      "total_tokens": 94499167,
+      "total_tokens": 2326107,
       "providers": {
-        "codex": 92173060,
         "opencode": 2326107
       }
     },
     {
       "day": "2026-04-14",
-      "total_tokens": 176696171,
-      "providers": {
-        "codex": 176696171
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-04-15",
-      "total_tokens": 334861168,
-      "providers": {
-        "codex": 334861168
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-04-16",
-      "total_tokens": 1404695482,
-      "providers": {
-        "codex": 1404695482
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-04-17",
-      "total_tokens": 191339830,
-      "providers": {
-        "codex": 191339830
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-04-18",
-      "total_tokens": 18724378,
-      "providers": {
-        "codex": 18724378
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-04-19",
-      "total_tokens": 222474829,
-      "providers": {
-        "codex": 222474829
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-04-20",
-      "total_tokens": 78355570,
-      "providers": {
-        "codex": 78355570
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-04-21",
-      "total_tokens": 104153092,
-      "providers": {
-        "codex": 104153092
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-04-22",
-      "total_tokens": 1715553,
-      "providers": {
-        "codex": 1715553
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-04-23",
-      "total_tokens": 182533715,
-      "providers": {
-        "codex": 182533715
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-04-24",
-      "total_tokens": 34030687,
-      "providers": {
-        "codex": 34030687
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-04-25",
-      "total_tokens": 4976498,
-      "providers": {
-        "codex": 4976498
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-04-26",
-      "total_tokens": 4468068,
-      "providers": {
-        "codex": 4468068
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-04-27",
@@ -1216,38 +661,28 @@
     },
     {
       "day": "2026-04-28",
-      "total_tokens": 6420371,
-      "providers": {
-        "codex": 6420371
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-04-29",
-      "total_tokens": 72127434,
-      "providers": {
-        "codex": 72127434
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-04-30",
-      "total_tokens": 25066448,
-      "providers": {
-        "codex": 25066448
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-05-01",
-      "total_tokens": 21108188,
-      "providers": {
-        "codex": 21108188
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-05-02",
-      "total_tokens": 193886,
-      "providers": {
-        "codex": 193886
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-05-03",
@@ -1256,360 +691,276 @@
     },
     {
       "day": "2026-05-04",
-      "total_tokens": 47085515,
-      "providers": {
-        "codex": 47085515
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-05-05",
-      "total_tokens": 71406029,
-      "providers": {
-        "codex": 71406029
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-05-06",
-      "total_tokens": 79489009,
-      "providers": {
-        "codex": 79489009
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-05-07",
-      "total_tokens": 81127950,
-      "providers": {
-        "codex": 81127950
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-05-08",
-      "total_tokens": 55451894,
+      "total_tokens": 24466,
       "providers": {
-        "codex": 55427428,
         "opencode": 24466
       }
     },
     {
       "day": "2026-05-09",
-      "total_tokens": 248997101,
-      "providers": {
-        "codex": 248997101
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-05-10",
-      "total_tokens": 296411515,
+      "total_tokens": 210023,
       "providers": {
-        "codex": 296201492,
         "opencode": 210023
       }
     },
     {
       "day": "2026-05-11",
-      "total_tokens": 236200486,
-      "providers": {
-        "codex": 236200486
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-05-12",
-      "total_tokens": 399610396,
-      "providers": {
-        "codex": 399610396
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-05-13",
-      "total_tokens": 154790210,
-      "providers": {
-        "codex": 154790210
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-05-14",
-      "total_tokens": 383018935,
-      "providers": {
-        "codex": 383018935
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-05-15",
-      "total_tokens": 764279619,
+      "total_tokens": 4803507,
       "providers": {
-        "codex": 759476112,
         "opencode": 4803507
       }
     },
     {
       "day": "2026-05-16",
-      "total_tokens": 241053883,
-      "providers": {
-        "codex": 241053883
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-05-17",
-      "total_tokens": 168481969,
-      "providers": {
-        "codex": 168481969
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-05-18",
-      "total_tokens": 652419216,
+      "total_tokens": 34096100,
       "providers": {
-        "codex": 618323116,
         "opencode": 34096100
       }
     },
     {
       "day": "2026-05-19",
-      "total_tokens": 263486050,
+      "total_tokens": 26668,
       "providers": {
-        "codex": 263459382,
         "opencode": 26668
       }
     },
     {
       "day": "2026-05-20",
-      "total_tokens": 337427267,
-      "providers": {
-        "codex": 337427267
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-05-21",
-      "total_tokens": 48028054,
-      "providers": {
-        "codex": 48028054
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-05-22",
-      "total_tokens": 186932737,
-      "providers": {
-        "codex": 186932737
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-05-23",
-      "total_tokens": 123962169,
-      "providers": {
-        "codex": 123962169
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-05-24",
-      "total_tokens": 42844165,
-      "providers": {
-        "codex": 42844165
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-05-25",
-      "total_tokens": 49926496,
-      "providers": {
-        "codex": 49926496
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-05-26",
-      "total_tokens": 104479099,
-      "providers": {
-        "codex": 104479099
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-05-27",
-      "total_tokens": 149490472,
-      "providers": {
-        "codex": 149490472
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-05-28",
-      "total_tokens": 257644765,
-      "providers": {
-        "codex": 257644765
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-05-29",
-      "total_tokens": 121241263,
-      "providers": {
-        "codex": 121241263
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-05-30",
-      "total_tokens": 32073040,
-      "providers": {
-        "codex": 32073040
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-05-31",
-      "total_tokens": 34438020,
-      "providers": {
-        "codex": 34438020
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-06-01",
-      "total_tokens": 388755186,
-      "providers": {
-        "codex": 388755186
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-06-02",
-      "total_tokens": 328963755,
+      "total_tokens": 1860699,
       "providers": {
-        "codex": 327103056,
         "opencode": 1860699
       }
     },
     {
       "day": "2026-06-03",
-      "total_tokens": 23738801,
+      "total_tokens": 6821858,
       "providers": {
-        "codex": 16916943,
         "opencode": 6821858
       }
     },
     {
       "day": "2026-06-04",
-      "total_tokens": 26459652,
-      "providers": {
-        "codex": 26459652
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-06-05",
-      "total_tokens": 276806422,
+      "total_tokens": 3388579,
       "providers": {
-        "codex": 273417843,
         "opencode": 3388579
       }
     },
     {
       "day": "2026-06-06",
-      "total_tokens": 236941492,
-      "providers": {
-        "codex": 236941492
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-06-07",
-      "total_tokens": 77636312,
+      "total_tokens": 9231327,
       "providers": {
-        "codex": 68404985,
         "opencode": 9231327
       }
     },
     {
       "day": "2026-06-08",
-      "total_tokens": 362917364,
+      "total_tokens": 1271339,
       "providers": {
-        "codex": 361646025,
         "opencode": 1271339
       }
     },
     {
       "day": "2026-06-09",
-      "total_tokens": 19362623,
+      "total_tokens": 3331846,
       "providers": {
-        "codex": 16030777,
         "opencode": 3331846
       }
     },
     {
       "day": "2026-06-10",
-      "total_tokens": 169489401,
-      "providers": {
-        "codex": 169489401
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-06-11",
-      "total_tokens": 475268119,
-      "providers": {
-        "codex": 475268119
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-06-12",
-      "total_tokens": 984445427,
-      "providers": {
-        "codex": 984445427
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-06-13",
-      "total_tokens": 381325294,
+      "total_tokens": 22923,
       "providers": {
-        "codex": 381302371,
         "opencode": 22923
       }
     },
     {
       "day": "2026-06-14",
-      "total_tokens": 134325749,
-      "providers": {
-        "codex": 134325749
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-06-15",
-      "total_tokens": 21372250,
-      "providers": {
-        "codex": 21372250
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-06-16",
-      "total_tokens": 216696555,
-      "providers": {
-        "codex": 216696555
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-06-17",
-      "total_tokens": 77415300,
+      "total_tokens": 31285,
       "providers": {
-        "codex": 77384015,
         "opencode": 31285
       }
     },
     {
       "day": "2026-06-18",
-      "total_tokens": 244311999,
-      "providers": {
-        "codex": 244311999
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-06-19",
-      "total_tokens": 94651647,
-      "providers": {
-        "codex": 94651647
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-06-20",
-      "total_tokens": 334060030,
+      "total_tokens": 2169197,
       "providers": {
-        "codex": 331890833,
         "opencode": 2169197
       }
     },
     {
       "day": "2026-06-21",
-      "total_tokens": 7867072,
-      "providers": {
-        "codex": 7867072
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-06-22",
@@ -1618,38 +969,28 @@
     },
     {
       "day": "2026-06-23",
-      "total_tokens": 48033718,
-      "providers": {
-        "codex": 48033718
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-06-24",
-      "total_tokens": 196101433,
-      "providers": {
-        "codex": 196101433
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-06-25",
-      "total_tokens": 117502522,
-      "providers": {
-        "codex": 117502522
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-06-26",
-      "total_tokens": 10577917,
-      "providers": {
-        "codex": 10577917
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-06-27",
-      "total_tokens": 224143479,
-      "providers": {
-        "codex": 224143479
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-06-28",
@@ -1658,10 +999,8 @@
     },
     {
       "day": "2026-06-29",
-      "total_tokens": 4794050,
-      "providers": {
-        "codex": 4794050
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-06-30",
@@ -1675,10 +1014,8 @@
     },
     {
       "day": "2026-07-02",
-      "total_tokens": 37072473,
-      "providers": {
-        "codex": 37072473
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-07-03",
@@ -1687,10 +1024,8 @@
     },
     {
       "day": "2026-07-04",
-      "total_tokens": 127679847,
-      "providers": {
-        "codex": 127679847
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-07-05",
@@ -1709,10 +1044,8 @@
     },
     {
       "day": "2026-07-08",
-      "total_tokens": 219461417,
-      "providers": {
-        "codex": 219461417
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-07-09",
@@ -1721,9 +1054,9 @@
     },
     {
       "day": "2026-07-10",
-      "total_tokens": 71440810,
+      "total_tokens": 35363737,
       "providers": {
-        "codex": 71440810
+        "codex": 35363737
       }
     },
     {
@@ -1735,10 +1068,8 @@
     },
     {
       "day": "2026-07-12",
-      "total_tokens": 1738104,
-      "providers": {
-        "codex": 1738104
-      }
+      "total_tokens": 0,
+      "providers": {}
     },
     {
       "day": "2026-07-13",
@@ -2073,6 +1404,477 @@
       "day": "2026-09-16",
       "total_tokens": 0,
       "providers": {}
+    },
+    {
+      "day": "2026-09-17",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-09-18",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-09-19",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-09-20",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-09-21",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-09-22",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-09-23",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-09-24",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-09-25",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-09-26",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-09-27",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-09-28",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-09-29",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-09-30",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-10-01",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-10-02",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-10-03",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-10-04",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-10-05",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-10-06",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-10-07",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-10-08",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-10-09",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-10-10",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-10-11",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-10-12",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-10-13",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-10-14",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-10-15",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-10-16",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-10-17",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-10-18",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-10-19",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-10-20",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-10-21",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-10-22",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-10-23",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-10-24",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-10-25",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-10-26",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-10-27",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-10-28",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-10-29",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-10-30",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-10-31",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-11-01",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-11-02",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-11-03",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-11-04",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-11-05",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-11-06",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-11-07",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-11-08",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-11-09",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-11-10",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-11-11",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-11-12",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-11-13",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-11-14",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-11-15",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-11-16",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-11-17",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-11-18",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-11-19",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-11-20",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-11-21",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-11-22",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-11-23",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-11-24",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-11-25",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-11-26",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-11-27",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-11-28",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-11-29",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-11-30",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-12-01",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-12-02",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-12-03",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-12-04",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-12-05",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-12-06",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-12-07",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-12-08",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-12-09",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-12-10",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-12-11",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-12-12",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-12-13",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-12-14",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-12-15",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-12-16",
+      "total_tokens": 281612,
+      "providers": {
+        "codex": 281612
+      }
+    },
+    {
+      "day": "2026-12-17",
+      "total_tokens": 7533696,
+      "providers": {
+        "codex": 7533696
+      }
+    },
+    {
+      "day": "2026-12-18",
+      "total_tokens": 34223,
+      "providers": {
+        "codex": 34223
+      }
     }
   ]
 }
