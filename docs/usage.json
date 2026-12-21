@@ -1,23 +1,8 @@
 {
-  "generated_at": "2026-12-18T22:29:31+08:00",
+  "generated_at": "2026-12-21T14:05:26+08:00",
   "timezone": "Local",
   "days": 365,
   "rows": [
-    {
-      "day": "2025-12-19",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-12-20",
-      "total_tokens": 0,
-      "providers": {}
-    },
-    {
-      "day": "2025-12-21",
-      "total_tokens": 0,
-      "providers": {}
-    },
     {
       "day": "2025-12-22",
       "total_tokens": 0,
@@ -1874,6 +1859,23 @@
       "total_tokens": 34223,
       "providers": {
         "codex": 34223
+      }
+    },
+    {
+      "day": "2026-12-19",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-12-20",
+      "total_tokens": 0,
+      "providers": {}
+    },
+    {
+      "day": "2026-12-21",
+      "total_tokens": 12638163,
+      "providers": {
+        "codex": 12638163
       }
     }
   ]
